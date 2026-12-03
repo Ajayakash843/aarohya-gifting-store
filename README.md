@@ -37,13 +37,13 @@ npm run preview
 
 - Product names, categories, prices and image URLs: `src/data/products.js`
 - Collection images and category descriptions: `src/data/products.js`
-- Brand colours, typography and responsive styles: `src/styles/global.css`
+- Brand colours, typography and responsive styles: `src/styles/global.css` and `src/styles/storefront-polish.css`
 - Placeholder contact details: `src/components/Footer.jsx` and `src/pages/Contact.jsx`
 
 ## Important production notes
 
 - Product prices and imagery are illustrative sample content. Replace them with approved catalogue details and licensed product photography before launch.
 - Contact information is deliberately shown as editable placeholder information. Replace it with verified business details.
-- Cart data persists in the browser using `localStorage`. Checkout is represented as an enquiry handoff; no payment gateway or order backend is connected.
+- Cart data persists in the browser using `localStorage`. Checkout opens an itemized WhatsApp enquiry; it does not place or pay for an order. Configure the WhatsApp link in `src/components/CartDrawer.jsx` with a verified business number before launch.
 - Enquiry and newsletter forms currently demonstrate client-side validation and success feedback only. Connect a secure backend, CRM or form provider to receive submissions.
 - For direct hosting on Vercel or another static host, configure SPA rewrites so nested routes resolve to `index.html`.

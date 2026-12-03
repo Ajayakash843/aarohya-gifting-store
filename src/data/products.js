@@ -1,4 +1,4 @@
-const img = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&q=85`;
+const img = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=720&q=78`;
 export const products = [
  {id:1,name:'Diwali Special Hamper',category:'Festive Combos',price:499,oldPrice:649,description:'A festive edit of gourmet treats and little delights.',image:img('photo-1607344645866-009c320b63e0'),tag:'Bestseller'},
  {id:2,name:'Office Munch Box',category:'Snacks Combos',price:249,oldPrice:299,description:'A cheerful assortment for the afternoon pause.',image:img('photo-1604908176997-125f25cc6f3d')},
