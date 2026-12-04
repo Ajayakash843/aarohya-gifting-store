@@ -208,3 +208,333 @@
     transition: none;
   }
 }
+
+.festive-hamper-section {
+  padding: 88px max(6vw, 24px) 96px;
+  background: #f5eee5;
+  border-top: 1px solid rgba(112, 31, 48, 0.12);
+}
+
+.festive-hamper-heading {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.festive-hamper-heading .eyebrow,
+.festive-hamper-products-heading .eyebrow,
+.festive-hamper-form > .eyebrow {
+  color: #8a6531;
+}
+
+.festive-hamper-heading h2 {
+  margin: 0;
+  color: #641c2d;
+  font: 500 clamp(36px, 4vw, 52px)/1.13 var(--serif);
+}
+
+.festive-hamper-heading > p:last-child {
+  max-width: 520px;
+  margin: 15px auto 0;
+  color: #71655c;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.festive-hamper-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
+  gap: 28px;
+  max-width: 1240px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.festive-hamper-products,
+.festive-hamper-form {
+  min-width: 0;
+  padding: 30px;
+  background: #fffdf8;
+  border: 1px solid rgba(112, 31, 48, 0.12);
+  box-shadow: 0 14px 40px rgba(67, 35, 29, 0.055);
+}
+
+.festive-hamper-products-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e8dfd3;
+}
+
+.festive-hamper-products-heading .eyebrow,
+.festive-hamper-form > .eyebrow {
+  margin-bottom: 8px;
+}
+
+.festive-hamper-products-heading h3,
+.festive-hamper-form > h3 {
+  margin: 0;
+  color: #641c2d;
+  font: 500 25px/1.2 var(--serif);
+}
+
+.festive-hamper-products-heading > span {
+  color: #786c60;
+  font-size: 10px;
+}
+
+.festive-hamper-product {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 14px;
+  min-height: 70px;
+  border-bottom: 1px solid #eee7de;
+}
+
+.festive-hamper-choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.festive-hamper-choice input {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  opacity: 0;
+}
+
+.festive-hamper-check {
+  display: grid;
+  flex: 0 0 19px;
+  width: 19px;
+  height: 19px;
+  place-items: center;
+  color: #fffdf8;
+  border: 1px solid #c8b9a7;
+  border-radius: 2px;
+}
+
+.festive-hamper-choice input:checked + .festive-hamper-check {
+  background: #641c2d;
+  border-color: #641c2d;
+}
+
+.festive-hamper-choice input:focus-visible + .festive-hamper-check {
+  outline: 2px solid #b8944f;
+  outline-offset: 3px;
+}
+
+.festive-hamper-product-name {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.festive-hamper-product-name strong {
+  overflow: hidden;
+  color: #342d29;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.festive-hamper-product-name small {
+  color: #918276;
+  font-size: 9px;
+}
+
+.festive-hamper-price {
+  color: #641c2d;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.festive-hamper-quantity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #51463f;
+  font-size: 10px;
+}
+
+.festive-hamper-quantity button {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  color: #641c2d;
+  background: transparent;
+  border: 1px solid #dfd4c6;
+}
+
+.festive-hamper-quantity button:disabled {
+  color: #bfb3a7;
+  cursor: not-allowed;
+}
+
+.festive-hamper-form > h3 {
+  margin-bottom: 19px;
+}
+
+.festive-hamper-summary {
+  padding: 14px 15px 0;
+  background: #f8f2e9;
+  border-top: 2px solid #b8944f;
+}
+
+.festive-hamper-summary > div:not(.festive-hamper-total) {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 8px 0;
+  color: #64594f;
+  font-size: 10px;
+}
+
+.festive-hamper-summary > div strong {
+  color: #641c2d;
+  white-space: nowrap;
+}
+
+.festive-hamper-summary > p {
+  margin: 0;
+  padding: 8px 0 15px;
+  color: #84796e;
+  font-size: 10px;
+}
+
+.festive-hamper-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 5px;
+  padding: 13px 0;
+  color: #641c2d;
+  border-top: 1px solid #e4d8c8;
+}
+
+.festive-hamper-total span {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.festive-hamper-total strong {
+  font: 500 19px var(--serif);
+}
+
+.festive-hamper-field {
+  display: block;
+  margin-top: 16px;
+  color: #493c35;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.festive-hamper-field input,
+.festive-hamper-field textarea {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  padding: 11px 12px;
+  color: #342d29;
+  background: #fffdf8;
+  border: 1px solid #e5dbce;
+  border-radius: 0;
+  font-size: 11px;
+}
+
+.festive-hamper-field textarea {
+  resize: vertical;
+}
+
+.festive-hamper-field input:focus,
+.festive-hamper-field textarea:focus {
+  border-color: #8e5c4c;
+  outline: 2px solid rgba(142, 92, 76, 0.12);
+}
+
+.festive-hamper-submit {
+  width: 100%;
+  margin-top: 20px;
+  background: #641c2d;
+}
+
+.festive-hamper-submit:hover {
+  background: #7b2c3d;
+}
+
+.festive-hamper-submit:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.festive-hamper-disclaimer {
+  margin: 11px 0 0;
+  color: #887e73;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.festive-hamper-success {
+  padding: 24px 0 4px;
+  color: #641c2d;
+}
+
+.festive-hamper-success h4 {
+  margin: 14px 0 8px;
+  font: 500 22px var(--serif);
+}
+
+.festive-hamper-success p {
+  margin: 0 0 20px;
+  color: #71655c;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+  .festive-hamper-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .festive-hamper-section {
+    padding: 65px 20px 72px;
+  }
+
+  .festive-hamper-products,
+  .festive-hamper-form {
+    padding: 22px 18px;
+  }
+
+  .festive-hamper-product {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 9px 12px;
+    padding: 10px 0;
+  }
+
+  .festive-hamper-choice {
+    grid-column: 1;
+  }
+
+  .festive-hamper-price {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .festive-hamper-quantity {
+    grid-column: 1 / -1;
+    justify-self: end;
+  }
+}
