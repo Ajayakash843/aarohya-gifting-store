@@ -7,8 +7,6 @@ const links = [
   ['Home', '/'],
   ['Corporate Gifting', '/services'],
   ['Festive Combos', '/festive-combos'],
-  ['Snacks Combos', '/snacks-combos'],
-  ['Premium Gifts', '/premium-gifts'],
   ['Custom Gifts', '/custom-gifts'],
   ['Bulk Orders', '/bulk-orders'],
   ['Contact Us', '/contact'],

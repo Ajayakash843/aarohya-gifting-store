@@ -49,15 +49,14 @@ function QuickView({ product, onClose, onAdd }) {
 function SearchModal({ open, onClose }) {
   const [query, setQuery] = useState('');
   const navigate = useNavigate();
-  const matches = products.filter((product) =>
-    `${product.name} ${product.category}`.toLowerCase().includes(query.toLowerCase())
-  );
   const productPath = {
     'Festive Combos': '/festive-combos',
-    'Snacks Combos': '/snacks-combos',
-    'Premium Gifts': '/premium-gifts',
     'Custom Gifts': '/custom-gifts',
   };
+  const matches = products.filter((product) =>
+    productPath[product.category] &&
+    `${product.name} ${product.category}`.toLowerCase().includes(query.toLowerCase())
+  );
 
   if (!open) return null;
 
@@ -128,8 +127,6 @@ function Layout() {
       '/': 'AAROHYA | Gifting & Experiences',
       '/services': 'Corporate Gifting Services | AAROHYA',
       '/festive-combos': 'Festive Gift Hampers | AAROHYA',
-      '/snacks-combos': 'Premium Snack Combos | AAROHYA',
-      '/premium-gifts': 'Executive Premium Gifts | AAROHYA',
       '/custom-gifts': 'Personalized Custom Gifts | AAROHYA',
       '/bulk-orders': 'Corporate Bulk Gifting | AAROHYA',
       '/contact': 'Contact AAROHYA',
@@ -153,8 +150,6 @@ function Layout() {
             <Route path="/" element={<Home onQuickView={setQuickViewProduct} />} />
             <Route path="/services" element={<Services />} />
             <Route path="/festive-combos" element={<Collection path="/festive-combos" onQuickView={setQuickViewProduct} />} />
-            <Route path="/snacks-combos" element={<Collection path="/snacks-combos" onQuickView={setQuickViewProduct} />} />
-            <Route path="/premium-gifts" element={<Collection path="/premium-gifts" onQuickView={setQuickViewProduct} />} />
             <Route path="/custom-gifts" element={<Collection path="/custom-gifts" onQuickView={setQuickViewProduct} />} />
             <Route path="/bulk-orders" element={<BulkOrders />} />
             <Route path="/contact" element={<Contact />} />

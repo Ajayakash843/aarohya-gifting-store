@@ -17,22 +17,6 @@ const configs = {
     items: ['Festive Treat Box', 'Traditional Celebration Box', 'Corporate Festive Hamper', 'Royal Festive Hamper'],
     listingTitle: 'Ready-made festive combos',
   },
-  '/snacks-combos': {
-    title: 'A little joy in every bite.',
-    eyebrow: 'THE SNACKS COLLECTION',
-    desc: 'Thoughtful assortments for tea breaks, team treats and everyday moments worth celebrating.',
-    image: 'photo-1490645935967-10de6ba17061',
-    category: 'Snacks Combos',
-    items: ['Mini Snack Box', 'Office Munch Box', 'Healthy Snack Box', 'Tea-Time Combo', 'Premium Snack Box', 'Chocolate Hampers'],
-  },
-  '/premium-gifts': {
-    title: 'The art of giving, elevated.',
-    eyebrow: 'THE EXECUTIVE EDIT',
-    desc: 'Distinctive desk companions and premium essentials for people who make a difference.',
-    image: 'photo-1544816155-12df9643f363',
-    category: 'Premium Gifts',
-    items: ['Executive Gift Box', 'Tech Lover Box', 'Work Desk Gift Box', 'Smart Office Box', 'Luxury Executive Box', 'Premium Corporate Accessories'],
-  },
   '/custom-gifts': {
     title: 'A gift that feels like yours.',
     eyebrow: 'THE PERSONAL TOUCH',

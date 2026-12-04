@@ -27,7 +27,5 @@ export const products = [
 ];
 export const categories = [
  {name:'Festive Combos',desc:'Celebrate beautifully, season after season.',image:img('photo-1607344645866-009c320b63e0'),path:'/festive-combos'},
- {name:'Snacks Combos',desc:'Curated bites for brighter workdays.',image:img('photo-1490645935967-10de6ba17061'),path:'/snacks-combos'},
- {name:'Premium Gifts',desc:'Executive essentials with a thoughtful edge.',image:img('photo-1544816155-12df9643f363'),path:'/premium-gifts'},
  {name:'Custom Gifts',desc:'Your people. Your identity. Your story.',image:img('photo-1513519245088-0e12902e5a38'),path:'/custom-gifts'}
 ];
