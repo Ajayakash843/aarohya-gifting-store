@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import { Menu, X, Search, UserRound, ShoppingBag } from 'lucide-react';
+import { Menu, X, Search, ShoppingBag } from 'lucide-react';
 import { useCart } from './CartContext';
 
 const links = [
@@ -45,9 +45,6 @@ export default function Header({ onCart, onSearch }) {
           <button className="icon-btn" aria-label="Search products" onClick={onSearch}>
             <Search />
           </button>
-          <Link className="icon-btn account-btn" aria-label="Contact and enquiries" to="/contact">
-            <UserRound />
-          </Link>
           <button className="icon-btn bag-btn" aria-label={`Shopping bag, ${count} items`} onClick={onCart}>
             <ShoppingBag />
             {count > 0 && <i>{count}</i>}
