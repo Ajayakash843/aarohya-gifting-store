@@ -215,6 +215,16 @@
   border-top: 1px solid rgba(112, 31, 48, 0.12);
 }
 
+.collection-hero-actions {
+  margin: 0 0 20px;
+}
+
+.collection-hero-actions .button {
+  min-height: 44px;
+  padding: 12px 13px;
+  font-size: 9px;
+}
+
 .festive-hamper-heading {
   max-width: 760px;
   margin: 0 auto 42px;
@@ -509,6 +519,37 @@
 }
 
 @media (max-width: 560px) {
+  .collection-hero-copy {
+    padding: 42px 24px 26px;
+  }
+
+  .collection-hero h1 {
+    margin-bottom: 14px;
+    font-size: clamp(34px, 9vw, 38px);
+    line-height: 1.05;
+  }
+
+  .collection-hero-copy > p:not(.eyebrow) {
+    margin-bottom: 18px;
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .collection-hero-actions {
+    gap: 8px;
+  }
+
+  .collection-hero-actions .button {
+    flex: 1 1 auto;
+    padding: 11px 10px;
+    white-space: nowrap;
+  }
+
+  .collection-hero-image {
+    height: 200px;
+    min-height: 0;
+  }
+
   .festive-hamper-section {
     padding: 65px 20px 72px;
   }

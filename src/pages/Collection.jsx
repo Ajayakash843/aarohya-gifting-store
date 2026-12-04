@@ -206,6 +206,16 @@ export default function Collection({ path, onQuickView }) {
           <p className="eyebrow gold-text">AAROHYA / {c.eyebrow}</p>
           <h1>{c.title}</h1>
           <p>{c.desc}</p>
+          {path === '/festive-combos' && (
+            <div className="hero-actions collection-hero-actions">
+              <a className="button button-gold" href="#ready-made-combos">
+                Explore festive combos <ArrowUpRight size={16} />
+              </a>
+              <a className="button button-outline-light" href="#build-your-own-hamper">
+                Build your own hamper <ArrowUpRight size={16} />
+              </a>
+            </div>
+          )}
           <span className="collection-count">CURATED WITH CARE · {c.items.length} GIFTING IDEAS</span>
         </div>
         <div className="collection-hero-image">
@@ -215,7 +225,7 @@ export default function Collection({ path, onQuickView }) {
           />
         </div>
       </section>
-      <section className="section collection-listing">
+      <section className="section collection-listing" id="ready-made-combos">
         <div className="listing-heading">
           <div>
             <p className="eyebrow">FIND YOUR FAVOURITE</p>
@@ -252,7 +262,7 @@ export default function Collection({ path, onQuickView }) {
           <div className="no-results">No gifts match that search. Try another name or clear the filter.</div>
         )}
       </section>
-      {path === '/festive-combos' && <FestiveHamperBuilder />}
+      {path === '/festive-combos' && <div id="build-your-own-hamper"><FestiveHamperBuilder /></div>}
       <section className="section">
         <CTA
           title="A collection made for your people."
